@@ -6,7 +6,7 @@ draft model on the GPU for speculative decoding. On a Mac mini (M6, 32 GB) it ge
 
 > Research release from Luoke Labs: an experiment in running a 31B model on the ANE, not a model used in our products.
 
-[中文说明](README_zh.md) · Model weights: [Hugging Face](https://huggingface.co/luokelabs/gemma-4-31B-it-ane-16k-research) · Engineering notes: [docs/](docs/)
+[中文说明](README_zh.md) · Model weights: [Hugging Face](https://huggingface.co/luokelabs/gemma-4-31B-it-CoreAI-ANE) · Engineering notes: [docs/](docs/)
 
 | Mac mini M6 32 GB, greedy | ANE (this repo) | GPU, MLX 4-bit | GPU, llama.cpp Q4_0 |
 |---|---|---|---|
