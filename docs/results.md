@@ -113,7 +113,7 @@ The GPU model gets 4 more items right out of 160: close to it, slightly below, o
 
 | | Wired after load | Min free while running with MTP |
 |---|---|---|
-| `m3k-16k` (released) | ~19.8 GB | 3.8–4.8 GB |
+| `m3k-16k` (released) | ~20.5 GB | 3.8–4.8 GB |
 | `m3u2-4k` | ~22.9 GB | ~2.9 GB |
 
 24 GB Macs do not fit (estimate from wired memory, not tested).
