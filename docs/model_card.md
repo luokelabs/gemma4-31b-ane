@@ -32,7 +32,7 @@ On a Mac mini (M6, 32 GB), greedy decoding, compared with the same model on the 
 |---|---|---|
 | Decode with MTP, short prompts | **26.1 tok/s** | 19.9 |
 | Decode with MTP at 1K / 8K / 15K context | **32.1 / 20.5 / 20.1** | 17.8 / 13.8 / 11.2 |
-| Prefill, 500–1000 / 15K tokens | 189–234 tok/s, median 222 / 69.6–75.1 s | 236–244 tok/s / 71.4 s |
+| Prefill, 500–1000 / 15K tokens | 182–242 tok/s, median 233 / 69.6–75.1 s | 236–243 tok/s / 71.4 s |
 | Whole-machine energy per generated token | **0.92 J** | 2.24 J |
 | KL vs fp32 (ref64) / top-1 | 0.220 / 59 of 64 | 0.172 / 61 of 64 |
 

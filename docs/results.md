@@ -40,9 +40,9 @@ Short and medium prompts (6 prompts, 500 and 1000 tokens, English/Chinese/code, 
 
 | | Prefill | Decode | Average total time |
 |---|---|---|---|
-| ANE `m3u2-4k` | 203–254 tok/s, median 248 | 21.3 tok/s | **15.6–15.8 s** |
-| ANE `m3k-16k` (released) | 189–234 tok/s, median 222 | 20.4–20.7 tok/s | **16.4–16.6 s** |
-| GPU MLX + MTP | 236–244 tok/s | 19.9 tok/s | 20.5 s |
+| ANE `m3u2-4k` | 199–255 tok/s, median 249 | 21.0–21.3 tok/s | **15.6–15.8 s** |
+| ANE `m3k-16k` (released) | 182–242 tok/s, median 233 | 20.1–20.5 tok/s | **16.4–16.6 s** |
+| GPU MLX + MTP | 236–243 tok/s, median 239 | 15.8 tok/s | 20.5 s |
 | ANE `m3` (8-token prefill) | 66 tok/s | — | 23.7 s |
 
 Long prompts (`m3k-16k`, a WikiText needle-in-a-haystack prompt with a passcode and a summary request,
