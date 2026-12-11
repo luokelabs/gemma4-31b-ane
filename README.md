@@ -13,7 +13,7 @@ draft model on the GPU for speculative decoding. On a Mac mini (M6, 32 GB) it ge
 | Decode with MTP drafter, 16 short prompts | **26.1 tok/s** | 19.9 | 19.7 |
 | Decode, 25 min sustained (1024-token answers) | **24.4 tok/s** | 17.6 | — |
 | Energy per generated token (25 min, whole machine) | **0.92 J** (21.8 W) | 2.24 J (39.2 W) | — |
-| Prefill, 500–1000 token prompts | 220–250 tok/s | 236–244 | ~169 |
+| Prefill, 500–1000 token prompts | 189–234 tok/s, median 222 (16K release); 203–254, median 248 (4K) | 236–244 | ~169 |
 | Prefill, 15K-token prompt | 69.6–75.1 s | 71.4 s | — |
 | Prefill energy per prompt token (1K–15K prompts) | **108–125 mJ** | 155–194 mJ | — |
 | Decode with MTP at 1K / 4K / 8K / 15K context | **32.1 / 21.4 / 20.5 / 20.1** | 17.8 / 14.3 / 13.8 / 11.2 | — |

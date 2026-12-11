@@ -40,8 +40,8 @@ Short and medium prompts (6 prompts, 500 and 1000 tokens, English/Chinese/code, 
 
 | | Prefill | Decode | Average total time |
 |---|---|---|---|
-| ANE `m3u2-4k` | 242–254 tok/s | 21.3 tok/s | **15.6–15.8 s** |
-| ANE `m3k-16k` (released) | 220–235 tok/s | 20.4–20.7 tok/s | **16.4–16.6 s** |
+| ANE `m3u2-4k` | 203–254 tok/s, median 248 | 21.3 tok/s | **15.6–15.8 s** |
+| ANE `m3k-16k` (released) | 189–234 tok/s, median 222 | 20.4–20.7 tok/s | **16.4–16.6 s** |
 | GPU MLX + MTP | 236–244 tok/s | 19.9 tok/s | 20.5 s |
 | ANE `m3` (8-token prefill) | 66 tok/s | — | 23.7 s |
 
