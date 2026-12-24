@@ -5,6 +5,8 @@
 
 > 螺壳实验室的研究性发布：验证 31B 模型能否跑在 ANE 上，不是螺壳产品中使用的模型。
 
+完整文章和数据：[在 Apple ANE 上运行完整的 Gemma 4 31B](https://luoke.ai/zh/blog/gemma4-31b-ane?utm_source=github&utm_medium=referral)
+
 [English](README.md) · 模型权重：[Hugging Face](https://huggingface.co/luokelabs/gemma-4-31B-it-CoreAI-ANE) · 工程笔记：[docs/](docs/)
 
 | Mac mini M6 32 GB，贪心解码 | ANE（本项目） | GPU，MLX 4 位 | GPU，llama.cpp Q4_0 |
