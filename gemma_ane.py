@@ -41,8 +41,10 @@ def tensor(key):
     from safetensors import safe_open
     global _idx
     if _idx is None:
-        _idx = json.loads((MODEL / "model.safetensors.index.json").read_text())["weight_map"]
-    with safe_open(str(MODEL / _idx[key]), "pt") as f:
+        index = MODEL / "model.safetensors.index.json"
+        _idx = json.loads(index.read_text())["weight_map"] if index.exists() else {}
+    shard = _idx[key] if _idx else "model.safetensors"
+    with safe_open(str(MODEL / shard), "pt") as f:
         return f.get_tensor(key)
 
 
